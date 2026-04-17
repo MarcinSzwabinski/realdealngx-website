@@ -1,0 +1,2105 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REAL DEAL NGX GmbH — Ihr Partner für chemische Dienstleistungen</title>
+  <meta name="description" content="REAL DEAL NGX GmbH — Lagerung, Umschlag und Konfektionierung von Lösungsmitteln. Ihr zuverlässiger Partner für chemische Dienstleistungen in Berlin.">
+  <meta property="og:title" content="REAL DEAL NGX GmbH — Chemische Dienstleistungen">
+  <meta property="og:description" content="Lagerung, Umschlag und Konfektionierung von Lösungsmitteln. Professionelle chemische Dienstleistungen aus Berlin.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://realdealngx.de">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?w=1200">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230A1628'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23E8750A' font-family='sans-serif' font-weight='700' font-size='10'%3ERDX%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* ========================================
+       CSS CUSTOM PROPERTIES
+    ======================================== */
+    :root {
+      --color-primary: #0A1628;
+      --color-primary-light: #112240;
+      --color-secondary: #3A6EA5;
+      --color-secondary-light: #4A8EC7;
+      --color-accent: #E8750A;
+      --color-accent-hover: #FF8A1F;
+      --color-bg: #F5F6F8;
+      --color-bg-alt: #ECEEF2;
+      --color-text: #1A1A2E;
+      --color-text-light: #5A5E6E;
+      --color-text-inverse: #F0F2F5;
+      --color-border: #D8DCE5;
+      --color-card-bg: #FFFFFF;
+      --font-heading: 'Outfit', sans-serif;
+      --font-body: 'Source Sans 3', sans-serif;
+      --max-width: 1200px;
+      --nav-height: 72px;
+      --transition-fast: 0.2s ease;
+      --transition-med: 0.4s ease;
+      --transition-slow: 0.7s ease;
+      --shadow-sm: 0 2px 8px rgba(10, 22, 40, 0.06);
+      --shadow-md: 0 8px 24px rgba(10, 22, 40, 0.1);
+      --shadow-lg: 0 16px 48px rgba(10, 22, 40, 0.14);
+      --shadow-card-hover: 0 20px 56px rgba(10, 22, 40, 0.18);
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 20px;
+    }
+
+    /* ========================================
+       RESET & BASE
+    ======================================== */
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--color-text);
+      background: var(--color-bg);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-heading);
+      line-height: 1.2;
+      font-weight: 700;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ========================================
+       SECTION DEFAULTS
+    ======================================== */
+    .section {
+      padding: 100px 0;
+      position: relative;
+    }
+
+    .section-label {
+      font-family: var(--font-heading);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--color-accent);
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .section-title {
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      color: var(--color-primary);
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .section-subtitle {
+      font-size: 1.1rem;
+      color: var(--color-text-light);
+      max-width: 640px;
+      line-height: 1.8;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 64px;
+    }
+
+    .section-header .section-subtitle {
+      margin: 0 auto;
+    }
+
+    /* Separator line */
+    .section-separator {
+      display: block;
+      width: 60px;
+      height: 3px;
+      background: linear-gradient(90deg, var(--color-accent), var(--color-secondary));
+      margin: 20px auto 0;
+      border-radius: 2px;
+    }
+
+    /* ========================================
+       REVEAL ANIMATIONS
+    ======================================== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+
+    /* ========================================
+       NAVIGATION
+    ======================================== */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      height: var(--nav-height);
+      display: flex;
+      align-items: center;
+      transition: background var(--transition-med), box-shadow var(--transition-med), backdrop-filter var(--transition-med);
+    }
+
+    .navbar.scrolled {
+      background: rgba(10, 22, 40, 0.95);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 2px 20px rgba(0,0,0,0.2);
+    }
+
+    .navbar .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-heading);
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: #fff;
+      letter-spacing: 0.5px;
+      z-index: 1001;
+    }
+
+    .nav-logo-icon {
+      width: 42px;
+      height: 42px;
+      background: var(--color-accent);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.65rem;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .nav-links a {
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: rgba(255,255,255,0.8);
+      transition: color var(--transition-fast);
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--color-accent);
+      transition: width var(--transition-fast);
+    }
+
+    .nav-links a:hover {
+      color: #fff;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    /* Language Switcher */
+    .lang-switch {
+      display: flex;
+      align-items: center;
+      background: rgba(255,255,255,0.1);
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.15);
+    }
+
+    .lang-btn {
+      padding: 6px 14px;
+      font-family: var(--font-heading);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      color: rgba(255,255,255,0.6);
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      transition: all var(--transition-fast);
+    }
+
+    .lang-btn.active {
+      background: var(--color-accent);
+      color: #fff;
+    }
+
+    .lang-btn:hover:not(.active) {
+      color: #fff;
+    }
+
+    /* Hamburger */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      z-index: 1001;
+      background: none;
+      border: none;
+      padding: 4px;
+    }
+
+    .hamburger span {
+      width: 24px;
+      height: 2px;
+      background: #fff;
+      border-radius: 2px;
+      transition: all var(--transition-fast);
+    }
+
+    .hamburger.open span:nth-child(1) {
+      transform: rotate(45deg) translate(5px, 5px);
+    }
+
+    .hamburger.open span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .hamburger.open span:nth-child(3) {
+      transform: rotate(-45deg) translate(5px, -5px);
+    }
+
+    /* Mobile Menu */
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(10, 22, 40, 0.98);
+      backdrop-filter: blur(20px);
+      z-index: 999;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      opacity: 0;
+      transition: opacity var(--transition-med);
+    }
+
+    .mobile-menu.open {
+      display: flex;
+      opacity: 1;
+    }
+
+    .mobile-menu a {
+      font-family: var(--font-heading);
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: rgba(255,255,255,0.85);
+      transition: color var(--transition-fast);
+    }
+
+    .mobile-menu a:hover {
+      color: var(--color-accent);
+    }
+
+    /* ========================================
+       HERO SECTION
+    ======================================== */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      background: var(--color-primary);
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+    }
+
+    .hero-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.35;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: linear-gradient(
+        135deg,
+        rgba(10, 22, 40, 0.92) 0%,
+        rgba(10, 22, 40, 0.7) 40%,
+        rgba(58, 110, 165, 0.3) 100%
+      );
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 3;
+      max-width: 720px;
+      padding-top: var(--nav-height);
+    }
+
+    .hero-label {
+      font-family: var(--font-heading);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--color-accent);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .hero-label::before {
+      content: '';
+      display: block;
+      width: 40px;
+      height: 2px;
+      background: var(--color-accent);
+    }
+
+    .hero-title {
+      font-size: clamp(2.2rem, 5.5vw, 3.6rem);
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 20px;
+      line-height: 1.1;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      color: rgba(255,255,255,0.7);
+      font-weight: 400;
+      margin-bottom: 40px;
+      letter-spacing: 1px;
+    }
+
+    .hero-subtitle span {
+      color: rgba(255,255,255,0.4);
+      margin: 0 4px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 36px;
+      background: var(--color-accent);
+      color: #fff;
+      font-family: var(--font-heading);
+      font-size: 0.95rem;
+      font-weight: 600;
+      border: none;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: all var(--transition-fast);
+      letter-spacing: 0.5px;
+    }
+
+    .btn-primary:hover {
+      background: var(--color-accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(232, 117, 10, 0.35);
+    }
+
+    .btn-primary svg {
+      width: 18px;
+      height: 18px;
+      transition: transform var(--transition-fast);
+    }
+
+    .btn-primary:hover svg {
+      transform: translateX(4px);
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 40px;
+      margin-top: 64px;
+      padding-top: 32px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .hero-stat-value {
+      font-family: var(--font-heading);
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--color-accent);
+    }
+
+    .hero-stat-label {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.5);
+      margin-top: 2px;
+    }
+
+    /* Hero scroll indicator */
+    .hero-scroll-indicator {
+      position: absolute;
+      bottom: 32px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 3;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: rgba(255,255,255,0.4);
+      font-size: 0.7rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-family: var(--font-heading);
+    }
+
+    .scroll-line {
+      width: 1px;
+      height: 40px;
+      background: linear-gradient(to bottom, var(--color-accent), transparent);
+      animation: scrollPulse 2s ease-in-out infinite;
+    }
+
+    @keyframes scrollPulse {
+      0%, 100% { opacity: 0.4; transform: scaleY(1); }
+      50% { opacity: 1; transform: scaleY(1.3); }
+    }
+
+    /* ========================================
+       ABOUT SECTION
+    ======================================== */
+    .about {
+      background: var(--color-card-bg);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .about::before {
+      content: '';
+      position: absolute;
+      top: -100px;
+      right: -100px;
+      width: 400px;
+      height: 400px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(58, 110, 165, 0.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .about-image {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      aspect-ratio: 4/3;
+    }
+
+    .about-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .about-image:hover img {
+      transform: scale(1.03);
+    }
+
+    .about-image-accent {
+      position: absolute;
+      bottom: -12px;
+      left: -12px;
+      width: 120px;
+      height: 120px;
+      border: 3px solid var(--color-accent);
+      border-radius: var(--radius-lg);
+      z-index: -1;
+    }
+
+    .about-text p {
+      font-size: 1.08rem;
+      color: var(--color-text-light);
+      margin-bottom: 24px;
+      line-height: 1.85;
+    }
+
+    .about-features {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 32px;
+    }
+
+    .about-feature {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-weight: 500;
+      color: var(--color-text);
+    }
+
+    .about-feature-icon {
+      width: 36px;
+      height: 36px;
+      min-width: 36px;
+      background: rgba(58, 110, 165, 0.1);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .about-feature-icon svg {
+      width: 18px;
+      height: 18px;
+      stroke: var(--color-secondary);
+    }
+
+    /* ========================================
+       SERVICES SECTION
+    ======================================== */
+    .services {
+      background: var(--color-bg);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .service-card {
+      background: var(--color-card-bg);
+      border-radius: var(--radius-md);
+      padding: 40px 32px;
+      border: 1px solid var(--color-border);
+      transition: all var(--transition-med);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--color-secondary), var(--color-accent));
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform var(--transition-med);
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-card-hover);
+      border-color: transparent;
+    }
+
+    .service-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .service-icon {
+      width: 56px;
+      height: 56px;
+      background: linear-gradient(135deg, rgba(58, 110, 165, 0.1), rgba(58, 110, 165, 0.05));
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+      transition: background var(--transition-med);
+    }
+
+    .service-card:hover .service-icon {
+      background: linear-gradient(135deg, var(--color-secondary), var(--color-accent));
+    }
+
+    .service-icon svg {
+      width: 28px;
+      height: 28px;
+      stroke: var(--color-secondary);
+      transition: stroke var(--transition-med);
+    }
+
+    .service-card:hover .service-icon svg {
+      stroke: #fff;
+    }
+
+    .service-card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 14px;
+      color: var(--color-primary);
+    }
+
+    .service-card p {
+      font-size: 0.97rem;
+      color: var(--color-text-light);
+      line-height: 1.75;
+    }
+
+    /* ========================================
+       PROCESS SECTION
+    ======================================== */
+    .process {
+      background: var(--color-primary);
+      color: #fff;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .process::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 50%;
+      height: 100%;
+      background: radial-gradient(ellipse at top right, rgba(58, 110, 165, 0.15), transparent 60%);
+      pointer-events: none;
+    }
+
+    .process .section-title {
+      color: #fff;
+    }
+
+    .process .section-subtitle {
+      color: rgba(255,255,255,0.6);
+    }
+
+    .process-timeline {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      position: relative;
+    }
+
+    .process-timeline::before {
+      content: '';
+      position: absolute;
+      top: 40px;
+      left: calc(16.66% + 16px);
+      right: calc(16.66% + 16px);
+      height: 2px;
+      background: rgba(255,255,255,0.1);
+    }
+
+    .process-step {
+      text-align: center;
+      position: relative;
+      padding-top: 80px;
+    }
+
+    .process-step-number {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 56px;
+      height: 56px;
+      background: linear-gradient(135deg, var(--color-accent), var(--color-accent-hover));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-heading);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #fff;
+      box-shadow: 0 8px 24px rgba(232, 117, 10, 0.3);
+      z-index: 2;
+    }
+
+    .process-step h3 {
+      font-size: 1.15rem;
+      margin-bottom: 12px;
+      color: #fff;
+    }
+
+    .process-step p {
+      font-size: 0.95rem;
+      color: rgba(255,255,255,0.6);
+      line-height: 1.7;
+    }
+
+    .process-step-icon {
+      margin: 0 auto 16px;
+      width: 44px;
+      height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .process-step-icon svg {
+      width: 32px;
+      height: 32px;
+      stroke: rgba(255,255,255,0.4);
+    }
+
+    /* ========================================
+       CONSULTING SECTION
+    ======================================== */
+    .consulting {
+      background: var(--color-card-bg);
+      position: relative;
+    }
+
+    .consulting-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .consulting-text h2 {
+      font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+      color: var(--color-primary);
+      margin-bottom: 20px;
+    }
+
+    .consulting-text p {
+      color: var(--color-text-light);
+      font-size: 1.05rem;
+      line-height: 1.8;
+      margin-bottom: 28px;
+    }
+
+    .consulting-industries {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .consulting-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 18px;
+      background: rgba(58, 110, 165, 0.08);
+      border: 1px solid rgba(58, 110, 165, 0.15);
+      border-radius: 24px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--color-secondary);
+      transition: all var(--transition-fast);
+    }
+
+    .consulting-tag:hover {
+      background: var(--color-secondary);
+      color: #fff;
+      border-color: var(--color-secondary);
+    }
+
+    .consulting-image {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      aspect-ratio: 4/3;
+    }
+
+    .consulting-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* ========================================
+       INDUSTRIES SECTION
+    ======================================== */
+    .industries {
+      background: var(--color-bg);
+    }
+
+    .industries-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    .industry-card {
+      background: var(--color-card-bg);
+      border-radius: var(--radius-md);
+      padding: 40px 24px;
+      text-align: center;
+      border: 1px solid var(--color-border);
+      transition: all var(--transition-med);
+    }
+
+    .industry-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--color-secondary);
+    }
+
+    .industry-icon {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 20px;
+      background: linear-gradient(135deg, rgba(58, 110, 165, 0.1), rgba(232, 117, 10, 0.05));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background var(--transition-med);
+    }
+
+    .industry-card:hover .industry-icon {
+      background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    }
+
+    .industry-icon svg {
+      width: 28px;
+      height: 28px;
+      stroke: var(--color-secondary);
+      transition: stroke var(--transition-med);
+    }
+
+    .industry-card:hover .industry-icon svg {
+      stroke: #fff;
+    }
+
+    .industry-card h3 {
+      font-size: 1.05rem;
+      color: var(--color-primary);
+    }
+
+    /* ========================================
+       STANDORT / LOCATION SECTION
+    ======================================== */
+    .location {
+      background: var(--color-bg);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .location::after {
+      content: '';
+      position: absolute;
+      bottom: -150px;
+      left: -150px;
+      width: 400px;
+      height: 400px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(232, 117, 10, 0.05) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .location-hero {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      aspect-ratio: 21/9;
+      margin-bottom: 56px;
+    }
+
+    .location-hero img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .location-hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(10, 22, 40, 0.7) 0%, transparent 60%);
+      display: flex;
+      align-items: flex-end;
+      padding: 40px;
+    }
+
+    .location-hero-text {
+      color: #fff;
+    }
+
+    .location-hero-text h3 {
+      font-size: 1.6rem;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+
+    .location-hero-text p {
+      font-size: 1rem;
+      color: rgba(255,255,255,0.7);
+    }
+
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+      align-items: start;
+    }
+
+    .location-features {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .location-feature {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      padding: 28px;
+      background: var(--color-card-bg);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--color-border);
+      transition: all var(--transition-med);
+    }
+
+    .location-feature:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(58, 110, 165, 0.2);
+    }
+
+    .location-feature-icon {
+      width: 52px;
+      height: 52px;
+      min-width: 52px;
+      background: linear-gradient(135deg, rgba(58, 110, 165, 0.1), rgba(58, 110, 165, 0.05));
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .location-feature-icon svg {
+      width: 24px;
+      height: 24px;
+      stroke: var(--color-secondary);
+    }
+
+    .location-feature h4 {
+      font-size: 1.05rem;
+      color: var(--color-primary);
+      margin-bottom: 6px;
+    }
+
+    .location-feature p {
+      font-size: 0.92rem;
+      color: var(--color-text-light);
+      line-height: 1.7;
+    }
+
+    .location-map {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--color-border);
+      height: 100%;
+      min-height: 380px;
+    }
+
+    .location-map iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 380px;
+      border: none;
+      display: block;
+    }
+
+    .location-address-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 20px 24px;
+      background: var(--color-card-bg);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--color-border);
+      margin-top: 24px;
+    }
+
+    .location-address-bar svg {
+      width: 20px;
+      height: 20px;
+      min-width: 20px;
+      stroke: var(--color-accent);
+    }
+
+    .location-address-bar span {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--color-text);
+    }
+
+    @media (max-width: 1024px) {
+      .location-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .location-map {
+        min-height: 320px;
+      }
+
+      .location-map iframe {
+        min-height: 320px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .location-hero {
+        aspect-ratio: 16/9;
+      }
+
+      .location-hero-overlay {
+        padding: 24px;
+      }
+
+      .location-hero-text h3 {
+        font-size: 1.2rem;
+      }
+    }
+
+    /* ========================================
+       CONTACT SECTION
+    ======================================== */
+    .contact {
+      background: var(--color-card-bg);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    .contact-info-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .contact-info-icon {
+      width: 44px;
+      height: 44px;
+      min-width: 44px;
+      background: rgba(58, 110, 165, 0.08);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .contact-info-icon svg {
+      width: 20px;
+      height: 20px;
+      stroke: var(--color-secondary);
+    }
+
+    .contact-info-label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--color-text-light);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 4px;
+      font-family: var(--font-heading);
+    }
+
+    .contact-info-value {
+      font-size: 1rem;
+      color: var(--color-text);
+      font-weight: 500;
+    }
+
+    .contact-info-value a {
+      color: var(--color-secondary);
+      transition: color var(--transition-fast);
+    }
+
+    .contact-info-value a:hover {
+      color: var(--color-accent);
+    }
+
+    .contact-legal {
+      margin-top: 16px;
+      padding-top: 20px;
+      border-top: 1px solid var(--color-border);
+      font-size: 0.88rem;
+      color: var(--color-text-light);
+      line-height: 1.8;
+    }
+
+    /* Contact Form */
+    .contact-form {
+      background: var(--color-bg);
+      padding: 40px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--color-border);
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-label {
+      display: block;
+      font-family: var(--font-heading);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--color-text);
+      margin-bottom: 8px;
+    }
+
+    .form-input,
+    .form-textarea {
+      width: 100%;
+      padding: 14px 18px;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      color: var(--color-text);
+      background: var(--color-card-bg);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-sm);
+      outline: none;
+      transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .form-input:focus,
+    .form-textarea:focus {
+      border-color: var(--color-secondary);
+      box-shadow: 0 0 0 3px rgba(58, 110, 165, 0.1);
+    }
+
+    .form-textarea {
+      resize: vertical;
+      min-height: 130px;
+    }
+
+    .form-submit {
+      width: 100%;
+      padding: 16px;
+      background: var(--color-primary);
+      color: #fff;
+      font-family: var(--font-heading);
+      font-size: 0.95rem;
+      font-weight: 600;
+      border: none;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: all var(--transition-fast);
+      letter-spacing: 0.5px;
+    }
+
+    .form-submit:hover {
+      background: var(--color-primary-light);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Map */
+    .contact-map {
+      margin-top: 56px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--color-border);
+    }
+
+    .contact-map iframe {
+      width: 100%;
+      height: 300px;
+      border: none;
+      display: block;
+    }
+
+    /* ========================================
+       FOOTER
+    ======================================== */
+    .footer {
+      background: var(--color-primary);
+      color: rgba(255,255,255,0.7);
+      padding: 64px 0 0;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 48px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .footer-brand p {
+      font-size: 0.95rem;
+      line-height: 1.7;
+      margin-top: 16px;
+      color: rgba(255,255,255,0.5);
+      max-width: 320px;
+    }
+
+    .footer h4 {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #fff;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 20px;
+    }
+
+    .footer-links a {
+      display: block;
+      font-size: 0.92rem;
+      color: rgba(255,255,255,0.55);
+      margin-bottom: 12px;
+      transition: color var(--transition-fast);
+    }
+
+    .footer-links a:hover {
+      color: var(--color-accent);
+    }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 24px 0;
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.35);
+    }
+
+    .footer-bottom-links {
+      display: flex;
+      gap: 24px;
+    }
+
+    .footer-bottom-links a {
+      color: rgba(255,255,255,0.35);
+      transition: color var(--transition-fast);
+    }
+
+    .footer-bottom-links a:hover {
+      color: var(--color-accent);
+    }
+
+    /* ========================================
+       RESPONSIVE
+    ======================================== */
+
+    /* Tablet */
+    @media (max-width: 1024px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .industries-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .about-grid,
+      .consulting-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .about-image {
+        max-width: 560px;
+      }
+
+      .consulting-image {
+        order: -1;
+        max-width: 560px;
+      }
+
+      .hero-stats {
+        gap: 28px;
+      }
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+      :root {
+        --nav-height: 64px;
+      }
+
+      .section {
+        padding: 72px 0;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+
+      .hero-content {
+        padding-top: calc(var(--nav-height) + 24px);
+      }
+
+      .hero-stats {
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .hero-scroll-indicator {
+        display: none;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .process-timeline {
+        grid-template-columns: 1fr;
+        gap: 48px;
+      }
+
+      .process-timeline::before {
+        display: none;
+      }
+
+      .industries-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-form {
+        padding: 24px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+      }
+
+      .section-header {
+        margin-bottom: 40px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 0 16px;
+      }
+
+      .hero-title {
+        font-size: 1.8rem;
+      }
+
+      .industries-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .industry-card {
+        padding: 28px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =============================================
+       NAVIGATION
+  ============================================= -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#hero" class="nav-logo">
+        <div class="nav-logo-icon">RDX</div>
+        <span>REAL DEAL NGX</span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about" data-de="Über uns" data-en="About Us">Über uns</a>
+        <a href="#services" data-de="Leistungen" data-en="Services">Leistungen</a>
+        <a href="#process" data-de="Prozess" data-en="Process">Prozess</a>
+        <a href="#consulting" data-de="Beratung" data-en="Consulting">Beratung</a>
+        <a href="#industries" data-de="Branchen" data-en="Industries">Branchen</a>
+        <a href="#standort" data-de="Standort" data-en="Location">Standort</a>
+        <a href="#contact" data-de="Kontakt" data-en="Contact">Kontakt</a>
+      </div>
+
+      <div class="nav-right">
+        <div class="lang-switch">
+          <button class="lang-btn active" id="langDE" onclick="switchLanguage('de')">DE</button>
+          <button class="lang-btn" id="langEN" onclick="switchLanguage('en')">EN</button>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" onclick="closeMobileMenu()" data-de="Über uns" data-en="About Us">Über uns</a>
+    <a href="#services" onclick="closeMobileMenu()" data-de="Leistungen" data-en="Services">Leistungen</a>
+    <a href="#process" onclick="closeMobileMenu()" data-de="Prozess" data-en="Process">Prozess</a>
+    <a href="#consulting" onclick="closeMobileMenu()" data-de="Beratung" data-en="Consulting">Beratung</a>
+    <a href="#industries" onclick="closeMobileMenu()" data-de="Branchen" data-en="Industries">Branchen</a>
+    <a href="#standort" onclick="closeMobileMenu()" data-de="Standort" data-en="Location">Standort</a>
+    <a href="#contact" onclick="closeMobileMenu()" data-de="Kontakt" data-en="Contact">Kontakt</a>
+    <div class="lang-switch" style="margin-top: 16px;">
+      <button class="lang-btn active" onclick="switchLanguage('de'); closeMobileMenu();">DE</button>
+      <button class="lang-btn" onclick="switchLanguage('en'); closeMobileMenu();">EN</button>
+    </div>
+  </div>
+
+  <!-- =============================================
+       HERO SECTION
+  ============================================= -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?w=1920&q=80" alt="Industrial chemical storage facility" loading="eager">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-label" data-de="REAL DEAL NGX GmbH · Berlin" data-en="REAL DEAL NGX GmbH · Berlin">REAL DEAL NGX GmbH · Berlin</div>
+        <h1 class="hero-title" data-de="Ihr Partner für chemische Dienstleistungen" data-en="Your Partner for Chemical Services">Ihr Partner für chemische Dienstleistungen</h1>
+        <p class="hero-subtitle">
+          <span class="hero-subtitle-text" data-de="Lagerung · Umschlag · Konfektionierung von Lösungsmitteln" data-en="Storage · Handling · Packaging of Solvents">Lagerung · Umschlag · Konfektionierung von Lösungsmitteln</span>
+        </p>
+        <a href="#contact" class="btn-primary" data-de="Kontakt aufnehmen" data-en="Contact Us">
+          Kontakt aufnehmen
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-value" data-de="100%" data-en="100%">100%</div>
+            <div class="hero-stat-label" data-de="Vorschriftskonform" data-en="Regulatory Compliant">Vorschriftskonform</div>
+          </div>
+          <div>
+            <div class="hero-stat-value" data-de="Berlin" data-en="Berlin">Berlin</div>
+            <div class="hero-stat-label" data-de="Firmensitz" data-en="Headquarters">Firmensitz</div>
+          </div>
+          <div>
+            <div class="hero-stat-value" data-de="6+" data-en="6+">6+</div>
+            <div class="hero-stat-label" data-de="Branchen betreut" data-en="Industries Served">Branchen betreut</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       ABOUT SECTION
+  ============================================= -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image reveal">
+          <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800&q=80" alt="Industrial chemical facility interior">
+          <div class="about-image-accent"></div>
+        </div>
+        <div class="about-text reveal reveal-delay-1">
+          <span class="section-label" data-de="Über uns" data-en="About Us">Über uns</span>
+          <h2 class="section-title" data-de="Erfahrung trifft Zuverlässigkeit" data-en="Experience Meets Reliability">Erfahrung trifft Zuverlässigkeit</h2>
+          <p data-de="Wir sind ein Unternehmen, das sich auf umfassende Dienstleistungen in den Bereichen Lagerung, Umschlag und Abfüllung von Lösungsmitteln spezialisiert hat. Mit Sitz in Berlin bieten wir maßgeschneiderte Lösungen für Unternehmen aus verschiedenen Branchen der chemischen Industrie." data-en="We are a company specializing in comprehensive services in the storage, handling, and packaging of solvents. Based in Berlin, we offer tailored solutions for companies across various branches of the chemical industry.">Wir sind ein Unternehmen, das sich auf umfassende Dienstleistungen in den Bereichen Lagerung, Umschlag und Abfüllung von Lösungsmitteln spezialisiert hat. Mit Sitz in Berlin bieten wir maßgeschneiderte Lösungen für Unternehmen aus verschiedenen Branchen der chemischen Industrie.</p>
+          <p data-de="Unser erfahrenes Team gewährleistet höchste Sicherheitsstandards und die Einhaltung aller geltenden Vorschriften bei jedem Schritt des Prozesses." data-en="Our experienced team ensures the highest safety standards and full compliance with all applicable regulations at every step of the process.">Unser erfahrenes Team gewährleistet höchste Sicherheitsstandards und die Einhaltung aller geltenden Vorschriften bei jedem Schritt des Prozesses.</p>
+          <div class="about-features">
+            <div class="about-feature">
+              <div class="about-feature-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              </div>
+              <span data-de="Zertifizierte Sicherheitsstandards" data-en="Certified Safety Standards">Zertifizierte Sicherheitsstandards</span>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              </div>
+              <span data-de="Flexible Kapazitäten" data-en="Flexible Capacities">Flexible Kapazitäten</span>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              </div>
+              <span data-de="Maßgeschneiderte Lösungen" data-en="Tailored Solutions">Maßgeschneiderte Lösungen</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       SERVICES SECTION
+  ============================================= -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label" data-de="Unsere Leistungen" data-en="Our Services">Unsere Leistungen</span>
+        <h2 class="section-title" data-de="Umfassende chemische Dienstleistungen" data-en="Comprehensive Chemical Services">Umfassende chemische Dienstleistungen</h2>
+        <p class="section-subtitle" data-de="Von der sicheren Lagerung bis zur professionellen Konfektionierung — wir bieten Ihnen alle Leistungen aus einer Hand." data-en="From safe storage to professional packaging — we offer you all services from a single source.">Von der sicheren Lagerung bis zur professionellen Konfektionierung — wir bieten Ihnen alle Leistungen aus einer Hand.</p>
+        <div class="section-separator"></div>
+      </div>
+      <div class="services-grid">
+        <!-- Service Card A: Lagerung / Storage -->
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3 data-de="Lagerung" data-en="Storage">Lagerung</h3>
+          <p data-de="Sichere Lagerung von Chemikalien unter Einhaltung aller Vorschriften. Kontrollierte Temperatur und Feuchtigkeit. Flexible Kapazitäten." data-en="Safe storage of chemicals in full regulatory compliance. Controlled temperature and humidity. Flexible capacities.">Sichere Lagerung von Chemikalien unter Einhaltung aller Vorschriften. Kontrollierte Temperatur und Feuchtigkeit. Flexible Kapazitäten.</p>
+        </div>
+        <!-- Service Card B: Umschlag / Handling -->
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+          </div>
+          <h3 data-de="Umschlag" data-en="Handling">Umschlag</h3>
+          <p data-de="Professioneller Wareneingang, Lagerung und Versand. Eigene Fahrzeugflotte und Zusammenarbeit mit renommierten Transportunternehmen." data-en="Professional goods receipt, storage, and dispatch. Own vehicle fleet and partnerships with renowned transport companies.">Professioneller Wareneingang, Lagerung und Versand. Eigene Fahrzeugflotte und Zusammenarbeit mit renommierten Transportunternehmen.</p>
+        </div>
+        <!-- Service Card C: Konfektionierung / Packaging -->
+        <div class="service-card reveal reveal-delay-3">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          </div>
+          <h3 data-de="Konfektionierung" data-en="Packaging">Konfektionierung</h3>
+          <p data-de="Abfüllung von Lösungsmitteln in verschiedene Behälter: Fässer (60/210L), Kanister (5/10/20/30L), Flaschen (0,5/1/2L)." data-en="Packaging of solvents into various containers: drums (60/210L), canisters (5/10/20/30L), bottles (0.5/1/2L).">Abfüllung von Lösungsmitteln in verschiedene Behälter: Fässer (60/210L), Kanister (5/10/20/30L), Flaschen (0,5/1/2L).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       PROCESS SECTION
+  ============================================= -->
+  <section class="section process" id="process">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label" data-de="Unser Prozess" data-en="Our Process">Unser Prozess</span>
+        <h2 class="section-title" data-de="Vom Wareneingang bis zum Versand" data-en="From Goods Receipt to Dispatch">Vom Wareneingang bis zum Versand</h2>
+        <p class="section-subtitle" data-de="Ein klar strukturierter Prozess gewährleistet Qualität und Sicherheit bei jedem Schritt." data-en="A clearly structured process ensures quality and safety at every step.">Ein klar strukturierter Prozess gewährleistet Qualität und Sicherheit bei jedem Schritt.</p>
+        <div class="section-separator"></div>
+      </div>
+      <div class="process-timeline">
+        <!-- Step 1 -->
+        <div class="process-step reveal reveal-delay-1">
+          <div class="process-step-number">1</div>
+          <div class="process-step-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          </div>
+          <h3 data-de="Wareneingang" data-en="Goods Receipt">Wareneingang</h3>
+          <p data-de="Professionelle Warenannahme unter höchsten Sicherheitsstandards" data-en="Professional goods receipt under highest safety standards">Professionelle Warenannahme unter höchsten Sicherheitsstandards</p>
+        </div>
+        <!-- Step 2 -->
+        <div class="process-step reveal reveal-delay-2">
+          <div class="process-step-number">2</div>
+          <div class="process-step-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3 data-de="Lagerung" data-en="Storage">Lagerung</h3>
+          <p data-de="Sichere Lagerung in kontrollierter Umgebung" data-en="Safe storage in a controlled environment">Sichere Lagerung in kontrollierter Umgebung</p>
+        </div>
+        <!-- Step 3 -->
+        <div class="process-step reveal reveal-delay-3">
+          <div class="process-step-number">3</div>
+          <div class="process-step-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </div>
+          <h3 data-de="Versand" data-en="Dispatch">Versand</h3>
+          <p data-de="Schneller und sicherer Versand an den Kunden" data-en="Fast and secure dispatch to the customer">Schneller und sicherer Versand an den Kunden</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       CONSULTING SECTION
+  ============================================= -->
+  <section class="section consulting" id="consulting">
+    <div class="container">
+      <div class="consulting-grid">
+        <div class="consulting-text reveal">
+          <span class="section-label" data-de="Technische Beratung" data-en="Technical Consulting">Technische Beratung</span>
+          <h2 data-de="Die richtige Lösung für Ihre Branche" data-en="The Right Solution for Your Industry">Die richtige Lösung für Ihre Branche</h2>
+          <p data-de="Wir unterstützen Sie bei der Auswahl des optimalen Lösungsmittels für Ihre spezifischen Anforderungen. Unser Fachwissen erstreckt sich über zahlreiche Industriezweige, in denen Lösungsmittel eine zentrale Rolle spielen." data-en="We support you in selecting the optimal solvent for your specific requirements. Our expertise spans numerous industry sectors where solvents play a central role.">Wir unterstützen Sie bei der Auswahl des optimalen Lösungsmittels für Ihre spezifischen Anforderungen. Unser Fachwissen erstreckt sich über zahlreiche Industriezweige, in denen Lösungsmittel eine zentrale Rolle spielen.</p>
+          <div class="consulting-industries">
+            <span class="consulting-tag" data-de="Farben & Lacke" data-en="Paints & Coatings">Farben & Lacke</span>
+            <span class="consulting-tag" data-de="Kosmetik & Reinigungsmittel" data-en="Cosmetics & Cleaning Products">Kosmetik & Reinigungsmittel</span>
+            <span class="consulting-tag" data-de="Kunststoffe" data-en="Plastics">Kunststoffe</span>
+            <span class="consulting-tag" data-de="Pharmazeutika" data-en="Pharmaceuticals">Pharmazeutika</span>
+            <span class="consulting-tag" data-de="Elektronik" data-en="Electronics">Elektronik</span>
+            <span class="consulting-tag" data-de="Metallindustrie" data-en="Metal Industry">Metallindustrie</span>
+          </div>
+        </div>
+        <div class="consulting-image reveal reveal-delay-2">
+          <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800&q=80" alt="Laboratory chemical analysis">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       INDUSTRIES SECTION
+  ============================================= -->
+  <section class="section industries" id="industries">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label" data-de="Branchen" data-en="Industries">Branchen</span>
+        <h2 class="section-title" data-de="Branchen, die wir bedienen" data-en="Industries We Serve">Branchen, die wir bedienen</h2>
+        <p class="section-subtitle" data-de="Unsere Dienstleistungen sind auf die Anforderungen verschiedener Industriezweige zugeschnitten." data-en="Our services are tailored to the requirements of various industry sectors.">Unsere Dienstleistungen sind auf die Anforderungen verschiedener Industriezweige zugeschnitten.</p>
+        <div class="section-separator"></div>
+      </div>
+      <div class="industries-grid">
+        <!-- Produktion / Manufacturing -->
+        <div class="industry-card reveal reveal-delay-1">
+          <div class="industry-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/></svg>
+          </div>
+          <h3 data-de="Produktion" data-en="Manufacturing">Produktion</h3>
+        </div>
+        <!-- Pharma / Pharmaceuticals -->
+        <div class="industry-card reveal reveal-delay-2">
+          <div class="industry-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg>
+          </div>
+          <h3 data-de="Pharma" data-en="Pharmaceuticals">Pharma</h3>
+        </div>
+        <!-- Chemie / Chemicals -->
+        <div class="industry-card reveal reveal-delay-3">
+          <div class="industry-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></svg>
+          </div>
+          <h3 data-de="Chemie" data-en="Chemicals">Chemie</h3>
+        </div>
+        <!-- Kosmetik / Cosmetics -->
+        <div class="industry-card reveal reveal-delay-4">
+          <div class="industry-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15.236 22-2.236-4h-2l-2.236 4"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/><line x1="6" y1="6" x2="18" y2="6"/></svg>
+          </div>
+          <h3 data-de="Kosmetik" data-en="Cosmetics">Kosmetik</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       STANDORT / LOCATION SECTION
+  ============================================= -->
+  <section class="section location" id="standort">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label" data-de="Unser Standort" data-en="Our Location">Unser Standort</span>
+        <h2 class="section-title" data-de="Lager- und Logistikzentrum Müllrose" data-en="Warehouse & Logistics Center Müllrose">Lager- und Logistikzentrum Müllrose</h2>
+        <p class="section-subtitle" data-de="Unser Betriebsstandort im Gewerbepark Müllrose bietet modernste Infrastruktur für die sichere Lagerung und den Umschlag von Lösungsmitteln." data-en="Our operational site in Müllrose Industrial Park offers state-of-the-art infrastructure for the safe storage and handling of solvents.">Unser Betriebsstandort im Gewerbepark Müllrose bietet modernste Infrastruktur für die sichere Lagerung und den Umschlag von Lösungsmitteln.</p>
+        <div class="section-separator"></div>
+      </div>
+
+      <div class="location-hero reveal">
+        <img src="warehouse.png" alt="IBC containers, storage racks and large tanks at Müllrose facility" loading="lazy">
+        <div class="location-hero-overlay">
+          <div class="location-hero-text">
+            <h3 data-de="Gewerbeparkring 22 · Müllrose" data-en="Gewerbeparkring 22 · Müllrose">Gewerbeparkring 22 · Müllrose</h3>
+            <p data-de="Brandenburg, Deutschland" data-en="Brandenburg, Germany">Brandenburg, Deutschland</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="location-grid">
+        <div class="location-features">
+          <!-- Truck Parking -->
+          <div class="location-feature reveal reveal-delay-1">
+            <div class="location-feature-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            </div>
+            <div>
+              <h4 data-de="LKW-Stellplätze" data-en="Truck Parking">LKW-Stellplätze</h4>
+              <p data-de="Großzügiger Betriebshof mit Parkplätzen für bis zu 10 Schwerlastfahrzeuge. Optimale Anbindung für Be- und Entladung rund um die Uhr." data-en="Spacious yard with parking for up to 10 heavy-duty vehicles. Optimal access for loading and unloading around the clock.">Großzügiger Betriebshof mit Parkplätzen für bis zu 10 Schwerlastfahrzeuge. Optimale Anbindung für Be- und Entladung rund um die Uhr.</p>
+            </div>
+          </div>
+          <!-- Storage Tanks -->
+          <div class="location-feature reveal reveal-delay-2">
+            <div class="location-feature-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/></svg>
+            </div>
+            <div>
+              <h4 data-de="Lagertanks (50m³ / 60m³)" data-en="Storage Tanks (50m³ / 60m³)">Lagertanks (50m³ / 60m³)</h4>
+              <p data-de="Großvolumige Lagertanks mit 50m³ und 60m³ Fassungsvermögen für die sichere Aufbewahrung flüssiger Lösungsmittel. Temperaturüberwachung und Auffangwannen gemäß geltender Vorschriften." data-en="Large-capacity storage tanks with 50m³ and 60m³ volumes for the safe storage of liquid solvents. Temperature monitoring and containment basins in compliance with applicable regulations.">Großvolumige Lagertanks mit 50m³ und 60m³ Fassungsvermögen für die sichere Aufbewahrung flüssiger Lösungsmittel. Temperaturüberwachung und Auffangwannen gemäß geltender Vorschriften.</p>
+            </div>
+          </div>
+          <!-- Warehouse -->
+          <div class="location-feature reveal reveal-delay-3">
+            <div class="location-feature-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <div>
+              <h4 data-de="Lagerhalle & IBC-Lager" data-en="Warehouse & IBC Storage">Lagerhalle & IBC-Lager</h4>
+              <p data-de="Geräumige Lagerflächen mit Schwerlastregalen für IBC-Container, Fässer und Kanister. Gefahrstofflager mit allen erforderlichen Genehmigungen und optimierter Raumnutzung." data-en="Spacious storage areas with heavy-duty shelving for IBC containers, drums, and canisters. Hazardous materials storage with all required permits and optimized space utilization.">Geräumige Lagerflächen mit Schwerlastregalen für IBC-Container, Fässer und Kanister. Gefahrstofflager mit allen erforderlichen Genehmigungen und optimierter Raumnutzung.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-2">
+          <div class="location-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2447.5!2d14.4224!3d52.2526!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a72e3c8b999999%3A0x0!2sGewerbeparkring+22%2C+15299+M%C3%BCllrose!5e0!3m2!1sde!2sde!4v1"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="REAL DEAL NGX GmbH - Standort Müllrose">
+            </iframe>
+          </div>
+          <div class="location-address-bar">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Gewerbeparkring 22, 15299 Müllrose, Deutschland</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       CONTACT SECTION
+  ============================================= -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label" data-de="Kontakt" data-en="Contact">Kontakt</span>
+        <h2 class="section-title" data-de="Nehmen Sie Kontakt auf" data-en="Get in Touch">Nehmen Sie Kontakt auf</h2>
+        <p class="section-subtitle" data-de="Haben Sie Fragen zu unseren Dienstleistungen? Wir freuen uns auf Ihre Nachricht." data-en="Have questions about our services? We look forward to hearing from you.">Haben Sie Fragen zu unseren Dienstleistungen? Wir freuen uns auf Ihre Nachricht.</p>
+        <div class="section-separator"></div>
+      </div>
+      <div class="contact-grid">
+        <!-- Contact Info -->
+        <div class="contact-info reveal">
+          <div class="contact-info-item">
+            <div class="contact-info-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <div class="contact-info-label" data-de="Adresse" data-en="Address">Adresse</div>
+              <div class="contact-info-value">Kurfürstendamm 226<br>D-10719 Berlin</div>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </div>
+            <div>
+              <div class="contact-info-label">E-Mail</div>
+              <div class="contact-info-value"><a href="mailto:info@realdealngx.de">info@realdealngx.de</a></div>
+            </div>
+          </div>
+
+          <div class="contact-legal">
+            <strong>REAL DEAL NGX GmbH</strong><br>
+            HRB 264020 B<br>
+            <span data-de="USt-ID" data-en="VAT ID">USt-ID</span>: DE364244593
+          </div>
+        </div>
+        <!-- Contact Form -->
+        <div class="contact-form reveal reveal-delay-1">
+          <form id="contactForm" onsubmit="handleFormSubmit(event)">
+            <div class="form-group">
+              <label class="form-label" for="name" data-de="Name" data-en="Name">Name</label>
+              <input class="form-input" type="text" id="name" name="name" required data-de-placeholder="Ihr vollständiger Name" data-en-placeholder="Your full name" placeholder="Ihr vollständiger Name">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="email">E-Mail</label>
+              <input class="form-input" type="email" id="email" name="email" required data-de-placeholder="Ihre E-Mail-Adresse" data-en-placeholder="Your email address" placeholder="Ihre E-Mail-Adresse">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="message" data-de="Nachricht" data-en="Message">Nachricht</label>
+              <textarea class="form-textarea" id="message" name="message" required data-de-placeholder="Wie können wir Ihnen helfen?" data-en-placeholder="How can we help you?"></textarea>
+            </div>
+            <button type="submit" class="form-submit" data-de="Nachricht senden" data-en="Send Message">Nachricht senden</button>
+          </form>
+        </div>
+      </div>
+      <!-- Google Map -->
+      <div class="contact-map reveal">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2428.5!2d13.3260!3d52.5020!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a850e1bf3fffff%3A0x0!2sKurf%C3%BCrstendamm+226%2C+10719+Berlin!5e0!3m2!1sde!2sde!4v1"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="REAL DEAL NGX GmbH - Standort Berlin">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       FOOTER
+  ============================================= -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo">
+            <div class="nav-logo-icon">RDX</div>
+            <span>REAL DEAL NGX</span>
+          </a>
+          <p data-de="Ihr zuverlässiger Partner für chemische Dienstleistungen. Lagerung, Umschlag und Konfektionierung von Lösungsmitteln — professionell und sicher." data-en="Your reliable partner for chemical services. Storage, handling, and packaging of solvents — professional and safe.">Ihr zuverlässiger Partner für chemische Dienstleistungen. Lagerung, Umschlag und Konfektionierung von Lösungsmitteln — professionell und sicher.</p>
+        </div>
+        <div>
+          <h4 data-de="Navigation" data-en="Navigation">Navigation</h4>
+          <div class="footer-links">
+            <a href="#about" data-de="Über uns" data-en="About Us">Über uns</a>
+            <a href="#services" data-de="Leistungen" data-en="Services">Leistungen</a>
+            <a href="#process" data-de="Prozess" data-en="Process">Prozess</a>
+            <a href="#standort" data-de="Standort" data-en="Location">Standort</a>
+            <a href="#contact" data-de="Kontakt" data-en="Contact">Kontakt</a>
+          </div>
+        </div>
+        <div>
+          <h4 data-de="Leistungen" data-en="Services">Leistungen</h4>
+          <div class="footer-links">
+            <a href="#services" data-de="Lagerung" data-en="Storage">Lagerung</a>
+            <a href="#services" data-de="Umschlag" data-en="Handling">Umschlag</a>
+            <a href="#services" data-de="Konfektionierung" data-en="Packaging">Konfektionierung</a>
+            <a href="#consulting" data-de="Beratung" data-en="Consulting">Beratung</a>
+          </div>
+        </div>
+        <div>
+          <h4 data-de="Kontakt" data-en="Contact">Kontakt</h4>
+          <div class="footer-links">
+            <a href="mailto:info@realdealngx.de">info@realdealngx.de</a>
+            <a href="#standort" data-de="Standort Müllrose" data-en="Müllrose Location">Standort Müllrose</a>
+            <a>Kurfürstendamm 226</a>
+            <a>D-10719 Berlin</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 REAL DEAL NGX GmbH. <span data-de="Alle Rechte vorbehalten." data-en="All rights reserved.">Alle Rechte vorbehalten.</span></span>
+        <div class="footer-bottom-links">
+          <a href="#" data-de="Impressum" data-en="Legal Notice">Impressum</a>
+          <a href="#" data-de="Datenschutz" data-en="Privacy Policy">Datenschutz</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =============================================
+       JAVASCRIPT
+  ============================================= -->
+  <script>
+    /* ========================================
+       LANGUAGE SWITCHER
+    ======================================== */
+    function switchLanguage(lang) {
+      // Update text content for all elements with data-de/data-en
+      document.querySelectorAll('[data-de]').forEach(function(el) {
+        var text = el.getAttribute('data-' + lang);
+        if (text) {
+          el.textContent = text;
+        }
+      });
+
+      // Update placeholders for form inputs
+      document.querySelectorAll('[data-de-placeholder]').forEach(function(el) {
+        var placeholder = el.getAttribute('data-' + lang + '-placeholder');
+        if (placeholder) {
+          el.placeholder = placeholder;
+        }
+      });
+
+      // Update textarea default text
+      var messageTextarea = document.getElementById('message');
+      if (messageTextarea) {
+        var ph = messageTextarea.getAttribute('data-' + lang + '-placeholder');
+        if (ph) messageTextarea.placeholder = ph;
+      }
+
+      // Update html lang attribute
+      document.documentElement.lang = lang;
+
+      // Update page title and meta
+      if (lang === 'de') {
+        document.title = 'REAL DEAL NGX GmbH — Ihr Partner für chemische Dienstleistungen';
+        document.querySelector('meta[name="description"]').content = 'REAL DEAL NGX GmbH — Lagerung, Umschlag und Konfektionierung von Lösungsmitteln. Ihr zuverlässiger Partner für chemische Dienstleistungen in Berlin.';
+      } else {
+        document.title = 'REAL DEAL NGX GmbH — Your Partner for Chemical Services';
+        document.querySelector('meta[name="description"]').content = 'REAL DEAL NGX GmbH — Storage, handling, and packaging of solvents. Your reliable partner for chemical services in Berlin.';
+      }
+
+      // Update active language button (all instances)
+      document.querySelectorAll('.lang-btn').forEach(function(btn) {
+        btn.classList.remove('active');
+        if (btn.textContent.trim() === lang.toUpperCase()) {
+          btn.classList.add('active');
+        }
+      });
+
+      // Save to localStorage
+      localStorage.setItem('lang', lang);
+    }
+
+    /* ========================================
+       NAVBAR SCROLL EFFECT
+    ======================================== */
+    var navbar = document.getElementById('navbar');
+    var lastScroll = 0;
+
+    window.addEventListener('scroll', function() {
+      var currentScroll = window.pageYOffset;
+      if (currentScroll > 80) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+      lastScroll = currentScroll;
+    });
+
+    /* ========================================
+       MOBILE MENU
+    ======================================== */
+    var hamburger = document.getElementById('hamburger');
+    var mobileMenu = document.getElementById('mobileMenu');
+
+    hamburger.addEventListener('click', function() {
+      this.classList.toggle('open');
+      mobileMenu.classList.toggle('open');
+      document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+    });
+
+    function closeMobileMenu() {
+      hamburger.classList.remove('open');
+      mobileMenu.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    /* ========================================
+       SCROLL REVEAL (Intersection Observer)
+    ======================================== */
+    var revealElements = document.querySelectorAll('.reveal');
+
+    var revealObserver = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.12,
+      rootMargin: '0px 0px -40px 0px'
+    });
+
+    revealElements.forEach(function(el) {
+      revealObserver.observe(el);
+    });
+
+    /* ========================================
+       CONTACT FORM (frontend-only)
+    ======================================== */
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      var lang = localStorage.getItem('lang') || 'de';
+      var btn = e.target.querySelector('.form-submit');
+      var originalText = btn.textContent;
+      
+      btn.textContent = lang === 'de' ? 'Wird gesendet...' : 'Sending...';
+      btn.style.opacity = '0.7';
+      btn.disabled = true;
+
+      setTimeout(function() {
+        btn.textContent = lang === 'de' ? '✓ Nachricht gesendet' : '✓ Message Sent';
+        btn.style.background = '#22c55e';
+        btn.style.opacity = '1';
+
+        setTimeout(function() {
+          btn.textContent = originalText;
+          btn.style.background = '';
+          btn.disabled = false;
+          e.target.reset();
+        }, 2500);
+      }, 1200);
+    }
+
+    /* ========================================
+       INIT: Load saved language
+    ======================================== */
+    (function() {
+      var savedLang = localStorage.getItem('lang') || 'de';
+      if (savedLang !== 'de') {
+        switchLanguage(savedLang);
+      }
+    })();
+  </script>
+</body>
+</html>
